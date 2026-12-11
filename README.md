@@ -5,6 +5,8 @@ This project was completed as part of the **MyGrowAI Data Analysis Internship As
 
 The objective of this project was to analyze an Electric Vehicle (EV) dataset containing Battery Electric Vehicles (BEVs) and Plug-in Hybrid Electric Vehicles (PHEVs). The project demonstrates the complete data analysis workflow, including data cleaning, exploratory data analysis (EDA), data visualization, and predictive modeling using Linear Regression.
 
+This dataset shows the Battery Electric Vehicles (BEVs) and Plug-in Hybrid Electric Vehicles (PHEVs) that are currently registered through Washington State Department of Licensing (DOL).
+
 ## Tools & Technologies
 - Python
 - Jupyter Notebook
